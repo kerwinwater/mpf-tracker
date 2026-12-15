@@ -1,19 +1,19 @@
 {
-  "lastUpdated": "2026-12-12T10:55:03.090748+08:00",
-  "lastUpdatedHKT": "2026-12-12 10:55 HKT",
-  "totalFunds": 32,
+  "lastUpdated": "2026-12-15T15:07:29.405478+08:00",
+  "lastUpdatedHKT": "2026-12-15 15:07 HKT",
+  "totalFunds": 31,
   "dataSource": "aastocks",
   "note": "aastocks.com/tc/mpf — 數據轉載自積金局",
   "funds": [
     {
       "id": "aa_0001",
-      "name": "不同集團",
+      "name": "華昌達",
       "provider": "",
-      "category": "22.840 不同集團 (06090.HK)",
-      "price": 4.45,
+      "category": "4.130 華昌達 (300278.SZ)",
+      "price": 0.69,
       "expenseRatio": 0.0,
       "returns": {
-        "oneYear": 24.198,
+        "oneYear": 20.058,
         "sixMonths": 0.0,
         "threeMonths": 0.0,
         "oneMonth": 0.0,
@@ -22,13 +22,13 @@
     },
     {
       "id": "aa_0002",
-      "name": "MINIMAX-W",
+      "name": "尚水智能",
       "provider": "",
-      "category": "227.600",
-      "price": 41.2,
+      "category": "58.680",
+      "price": 9.78,
       "expenseRatio": 0.0,
       "returns": {
-        "oneYear": 22.103,
+        "oneYear": 20.0,
         "sixMonths": 0.0,
         "threeMonths": 0.0,
         "oneMonth": 0.0,
@@ -37,13 +37,13 @@
     },
     {
       "id": "aa_0003",
-      "name": "艾為電子",
+      "name": "精測電子",
       "provider": "",
-      "category": "66.000 艾為電子 (688798.SH)",
-      "price": 11.0,
+      "category": "133.490",
+      "price": 17.59,
       "expenseRatio": 0.0,
       "returns": {
-        "oneYear": 20.0,
+        "oneYear": 15.177,
         "sixMonths": 0.0,
         "threeMonths": 0.0,
         "oneMonth": 0.0,
@@ -52,13 +52,13 @@
     },
     {
       "id": "aa_0004",
-      "name": "每日互動",
+      "name": "納百川",
       "provider": "",
-      "category": "24.240 每日互動 (300766.SZ)",
-      "price": 4.04,
+      "category": "42.900",
+      "price": 5.6,
       "expenseRatio": 0.0,
       "returns": {
-        "oneYear": 20.0,
+        "oneYear": 15.013,
         "sixMonths": 0.0,
         "threeMonths": 0.0,
         "oneMonth": 0.0,
@@ -67,13 +67,13 @@
     },
     {
       "id": "aa_0005",
-      "name": "開潤股份",
+      "name": "歡創科技",
       "provider": "",
-      "category": "23.660",
-      "price": 3.18,
+      "category": "109.200 歡創科技 (06802.HK)",
+      "price": 14.2,
       "expenseRatio": 0.0,
       "returns": {
-        "oneYear": 15.527,
+        "oneYear": 14.947,
         "sixMonths": 0.0,
         "threeMonths": 0.0,
         "oneMonth": 0.0,
@@ -82,13 +82,13 @@
     },
     {
       "id": "aa_0006",
-      "name": "滴普科技",
+      "name": "宏工科技",
       "provider": "",
-      "category": "7.360",
-      "price": 0.855,
+      "category": "58.600",
+      "price": 7.54,
       "expenseRatio": 0.0,
       "returns": {
-        "oneYear": 13.144,
+        "oneYear": 14.767,
         "sixMonths": 0.0,
         "threeMonths": 0.0,
         "oneMonth": 0.0,
@@ -97,13 +97,13 @@
     },
     {
       "id": "aa_0007",
-      "name": "希迪智駕",
+      "name": "深圳控股",
       "provider": "",
-      "category": "8.015",
-      "price": 0.92,
+      "category": "0.475",
+      "price": 0.06,
       "expenseRatio": 0.0,
       "returns": {
-        "oneYear": 12.967,
+        "oneYear": 14.458,
         "sixMonths": 0.0,
         "threeMonths": 0.0,
         "oneMonth": 0.0,
@@ -112,13 +112,13 @@
     },
     {
       "id": "aa_0008",
-      "name": "華寶股份",
+      "name": "廈鎢新能",
       "provider": "",
-      "category": "25.380",
-      "price": 2.71,
+      "category": "39.230 廈鎢新能 (688778.SH)",
+      "price": 4.89,
       "expenseRatio": 0.0,
       "returns": {
-        "oneYear": 11.954,
+        "oneYear": 14.24,
         "sixMonths": 0.0,
         "threeMonths": 0.0,
         "oneMonth": 0.0,
@@ -127,13 +127,13 @@
     },
     {
       "id": "aa_0009",
-      "name": "歐聖電氣",
+      "name": "精鍛科技",
       "provider": "",
-      "category": "16.790",
-      "price": 1.78,
+      "category": "11.490",
+      "price": 1.29,
       "expenseRatio": 0.0,
       "returns": {
-        "oneYear": 11.859,
+        "oneYear": 12.647,
         "sixMonths": 0.0,
         "threeMonths": 0.0,
         "oneMonth": 0.0,
@@ -142,13 +142,13 @@
     },
     {
       "id": "aa_0010",
-      "name": "景業智能",
+      "name": "兆威機電",
       "provider": "",
-      "category": "56.260",
-      "price": 5.53,
+      "category": "32.120",
+      "price": 3.58,
       "expenseRatio": 0.0,
       "returns": {
-        "oneYear": 10.901,
+        "oneYear": 12.544,
         "sixMonths": 0.0,
         "threeMonths": 0.0,
         "oneMonth": 0.0,
@@ -157,13 +157,13 @@
     },
     {
       "id": "aa_0011",
-      "name": "群核科技",
+      "name": "麥科醫藥－Ｂ",
       "provider": "",
-      "category": "3.215",
-      "price": 0.305,
+      "category": "19.880",
+      "price": 2.18,
       "expenseRatio": 0.0,
       "returns": {
-        "oneYear": 10.481,
+        "oneYear": 12.316,
         "sixMonths": 0.0,
         "threeMonths": 0.0,
         "oneMonth": 0.0,
@@ -172,13 +172,13 @@
     },
     {
       "id": "aa_0012",
-      "name": "曦智科技－Ｐ",
+      "name": "台基股份",
       "provider": "",
-      "category": "279.200",
-      "price": 25.6,
+      "category": "24.330",
+      "price": 2.38,
       "expenseRatio": 0.0,
       "returns": {
-        "oneYear": 10.095,
+        "oneYear": 10.843,
         "sixMonths": 0.0,
         "threeMonths": 0.0,
         "oneMonth": 0.0,
@@ -187,13 +187,13 @@
     },
     {
       "id": "aa_0013",
-      "name": "勁嘉股份",
+      "name": "隆盛科技",
       "provider": "",
-      "category": "3.390",
-      "price": 0.31,
+      "category": "19.720",
+      "price": 1.89,
       "expenseRatio": 0.0,
       "returns": {
-        "oneYear": 10.065,
+        "oneYear": 10.6,
         "sixMonths": 0.0,
         "threeMonths": 0.0,
         "oneMonth": 0.0,
@@ -202,13 +202,13 @@
     },
     {
       "id": "aa_0014",
-      "name": "南京新百",
+      "name": "漢馬科技",
       "provider": "",
-      "category": "5.250",
-      "price": 0.48,
+      "category": "3.160",
+      "price": 0.29,
       "expenseRatio": 0.0,
       "returns": {
-        "oneYear": 10.063,
+        "oneYear": 10.105,
         "sixMonths": 0.0,
         "threeMonths": 0.0,
         "oneMonth": 0.0,
@@ -217,13 +217,13 @@
     },
     {
       "id": "aa_0015",
-      "name": "長虹美菱",
+      "name": "德昌股份",
       "provider": "",
-      "category": "7.000",
-      "price": 0.64,
+      "category": "11.960",
+      "price": 1.09,
       "expenseRatio": 0.0,
       "returns": {
-        "oneYear": 10.063,
+        "oneYear": 10.028,
         "sixMonths": 0.0,
         "threeMonths": 0.0,
         "oneMonth": 0.0,
@@ -232,13 +232,13 @@
     },
     {
       "id": "aa_0016",
-      "name": "信雅達",
+      "name": "電子城",
       "provider": "",
-      "category": "11.940",
-      "price": 1.09,
+      "category": "4.170",
+      "price": 0.38,
       "expenseRatio": 0.0,
       "returns": {
-        "oneYear": 10.046,
+        "oneYear": 10.026,
         "sixMonths": 0.0,
         "threeMonths": 0.0,
         "oneMonth": 0.0,
@@ -247,100 +247,10 @@
     },
     {
       "id": "aa_0017",
-      "name": "杭鋼股份",
+      "name": "德龍匯能",
       "provider": "",
-      "category": "5.920",
-      "price": 0.54,
-      "expenseRatio": 0.0,
-      "returns": {
-        "oneYear": 10.037,
-        "sixMonths": 0.0,
-        "threeMonths": 0.0,
-        "oneMonth": 0.0,
-        "ytd": 0.0
-      }
-    },
-    {
-      "id": "aa_0018",
-      "name": "華電遼能",
-      "provider": "",
-      "category": "9.210",
-      "price": 0.84,
-      "expenseRatio": 0.0,
-      "returns": {
-        "oneYear": 10.036,
-        "sixMonths": 0.0,
-        "threeMonths": 0.0,
-        "oneMonth": 0.0,
-        "ytd": 0.0
-      }
-    },
-    {
-      "id": "aa_0019",
-      "name": "永順泰",
-      "provider": "",
-      "category": "9.100",
-      "price": 0.83,
-      "expenseRatio": 0.0,
-      "returns": {
-        "oneYear": 10.036,
-        "sixMonths": 0.0,
-        "threeMonths": 0.0,
-        "oneMonth": 0.0,
-        "ytd": 0.0
-      }
-    },
-    {
-      "id": "aa_0020",
-      "name": "橫店影視",
-      "provider": "",
-      "category": "18.550",
-      "price": 1.69,
-      "expenseRatio": 0.0,
-      "returns": {
-        "oneYear": 10.024,
-        "sixMonths": 0.0,
-        "threeMonths": 0.0,
-        "oneMonth": 0.0,
-        "ytd": 0.0
-      }
-    },
-    {
-      "id": "aa_0021",
-      "name": "一鳴食品",
-      "provider": "",
-      "category": "23.710",
-      "price": 2.16,
-      "expenseRatio": 0.0,
-      "returns": {
-        "oneYear": 10.023,
-        "sixMonths": 0.0,
-        "threeMonths": 0.0,
-        "oneMonth": 0.0,
-        "ytd": 0.0
-      }
-    },
-    {
-      "id": "aa_0022",
-      "name": "國光電器",
-      "provider": "",
-      "category": "9.550",
-      "price": 0.87,
-      "expenseRatio": 0.0,
-      "returns": {
-        "oneYear": 10.023,
-        "sixMonths": 0.0,
-        "threeMonths": 0.0,
-        "oneMonth": 0.0,
-        "ytd": 0.0
-      }
-    },
-    {
-      "id": "aa_0023",
-      "name": "航錦科技",
-      "provider": "",
-      "category": "10.320",
-      "price": 0.94,
+      "category": "20.530",
+      "price": 1.87,
       "expenseRatio": 0.0,
       "returns": {
         "oneYear": 10.021,
@@ -351,23 +261,8 @@
       }
     },
     {
-      "id": "aa_0024",
-      "name": "望變電氣",
-      "provider": "",
-      "category": "12.300",
-      "price": 1.12,
-      "expenseRatio": 0.0,
-      "returns": {
-        "oneYear": 10.018,
-        "sixMonths": 0.0,
-        "threeMonths": 0.0,
-        "oneMonth": 0.0,
-        "ytd": 0.0
-      }
-    },
-    {
-      "id": "aa_0025",
-      "name": "紅太陽",
+      "id": "aa_0018",
+      "name": "貴州燃氣",
       "provider": "",
       "category": "6.150",
       "price": 0.56,
@@ -381,14 +276,119 @@
       }
     },
     {
-      "id": "aa_0026",
-      "name": "浙大網新",
+      "id": "aa_0019",
+      "name": "華新精科",
       "provider": "",
-      "category": "8.130",
-      "price": 0.74,
+      "category": "36.580",
+      "price": 3.33,
       "expenseRatio": 0.0,
       "returns": {
-        "oneYear": 10.014,
+        "oneYear": 10.015,
+        "sixMonths": 0.0,
+        "threeMonths": 0.0,
+        "oneMonth": 0.0,
+        "ytd": 0.0
+      }
+    },
+    {
+      "id": "aa_0020",
+      "name": "快克智能",
+      "provider": "",
+      "category": "41.420",
+      "price": 3.77,
+      "expenseRatio": 0.0,
+      "returns": {
+        "oneYear": 10.013,
+        "sixMonths": 0.0,
+        "threeMonths": 0.0,
+        "oneMonth": 0.0,
+        "ytd": 0.0
+      }
+    },
+    {
+      "id": "aa_0021",
+      "name": "賽力斯",
+      "provider": "",
+      "category": "45.380",
+      "price": 4.13,
+      "expenseRatio": 0.0,
+      "returns": {
+        "oneYear": 10.012,
+        "sixMonths": 0.0,
+        "threeMonths": 0.0,
+        "oneMonth": 0.0,
+        "ytd": 0.0
+      }
+    },
+    {
+      "id": "aa_0022",
+      "name": "電科芯片",
+      "provider": "",
+      "category": "11.320",
+      "price": 1.03,
+      "expenseRatio": 0.0,
+      "returns": {
+        "oneYear": 10.01,
+        "sixMonths": 0.0,
+        "threeMonths": 0.0,
+        "oneMonth": 0.0,
+        "ytd": 0.0
+      }
+    },
+    {
+      "id": "aa_0023",
+      "name": "上海洗霸",
+      "provider": "",
+      "category": "46.160",
+      "price": 4.2,
+      "expenseRatio": 0.0,
+      "returns": {
+        "oneYear": 10.01,
+        "sixMonths": 0.0,
+        "threeMonths": 0.0,
+        "oneMonth": 0.0,
+        "ytd": 0.0
+      }
+    },
+    {
+      "id": "aa_0024",
+      "name": "萬向錢潮",
+      "provider": "",
+      "category": "12.090",
+      "price": 1.1,
+      "expenseRatio": 0.0,
+      "returns": {
+        "oneYear": 10.009,
+        "sixMonths": 0.0,
+        "threeMonths": 0.0,
+        "oneMonth": 0.0,
+        "ytd": 0.0
+      }
+    },
+    {
+      "id": "aa_0025",
+      "name": "亮晴控股",
+      "provider": "",
+      "category": "48.200",
+      "price": 3.84,
+      "expenseRatio": 0.0,
+      "returns": {
+        "oneYear": 8.656,
+        "sixMonths": 0.0,
+        "threeMonths": 0.0,
+        "oneMonth": 0.0,
+        "ytd": 0.0
+      }
+    },
+    {
+      "id": "aa_0026",
+      "name": "納真科技",
+      "provider": "",
+      "category": "21.260",
+      "price": 1.66,
+      "expenseRatio": 0.0,
+      "returns": {
+        "oneYear": 8.469,
         "sixMonths": 0.0,
         "threeMonths": 0.0,
         "oneMonth": 0.0,
@@ -397,13 +397,13 @@
     },
     {
       "id": "aa_0027",
-      "name": "勁方醫藥－Ｂ",
+      "name": "優必選",
       "provider": "",
-      "category": "24.140",
-      "price": 2.08,
+      "category": "71.800",
+      "price": 5.2,
       "expenseRatio": 0.0,
       "returns": {
-        "oneYear": 9.429,
+        "oneYear": 7.808,
         "sixMonths": 0.0,
         "threeMonths": 0.0,
         "oneMonth": 0.0,
@@ -412,13 +412,13 @@
     },
     {
       "id": "aa_0028",
-      "name": "科拓股份",
+      "name": "創想三維",
       "provider": "",
-      "category": "268.800",
-      "price": 21.2,
+      "category": "7.370",
+      "price": 0.51,
       "expenseRatio": 0.0,
       "returns": {
-        "oneYear": 8.562,
+        "oneYear": 7.434,
         "sixMonths": 0.0,
         "threeMonths": 0.0,
         "oneMonth": 0.0,
@@ -427,13 +427,13 @@
     },
     {
       "id": "aa_0029",
-      "name": "寶濟藥業－Ｂ",
+      "name": "鼎泰高科",
       "provider": "",
-      "category": "8.820",
-      "price": 0.675,
+      "category": "97.300",
+      "price": 5.6,
       "expenseRatio": 0.0,
       "returns": {
-        "oneYear": 8.287,
+        "oneYear": 6.107,
         "sixMonths": 0.0,
         "threeMonths": 0.0,
         "oneMonth": 0.0,
@@ -442,21 +442,6 @@
     },
     {
       "id": "aa_0030",
-      "name": "雲鋒金融",
-      "provider": "",
-      "category": "1.720",
-      "price": 0.13,
-      "expenseRatio": 0.0,
-      "returns": {
-        "oneYear": 8.176,
-        "sixMonths": 0.0,
-        "threeMonths": 0.0,
-        "oneMonth": 0.0,
-        "ytd": 0.0
-      }
-    },
-    {
-      "id": "aa_0031",
       "name": "名稱",
       "provider": "",
       "category": "現價",
@@ -471,8 +456,8 @@
       }
     },
     {
-      "id": "aa_0032",
-      "name": "深股通活躍股票/ETF 最大%升幅 最大%跌幅 最大成交額 名稱 現價 升跌 升跌% 每日互動 24.240 每日互動 (300766.SZ) +4.040 +20.000% 開潤股份 23.660 +3.180 +15.527% 華寶股份 25.380 +2.710 +11.954% 歐聖電氣 16.790 +1.780 +11.859% 勁嘉股份 3.390 +0.310 +10.065% 長虹美菱 7.000 +0.640 +10.063% 永順泰 9.100 +0.830 +10.036% 國光電器 9.550 +0.870 +10.023% 航錦科技 10.320 +0.940 +10.021% 紅太陽 6.150 +0.560 +10.018% 最後更新：2026/12/11 15:01",
+      "id": "aa_0031",
+      "name": "深股通活躍股票/ETF 最大%升幅 最大%跌幅 最大成交額 名稱 現價 升跌 升跌% 華昌達 4.130 華昌達 (300278.SZ) +0.690 +20.058% 尚水智能 58.680 +9.780 +20.000% 精測電子 133.490 +17.590 +15.177% 納百川 42.900 +5.600 +15.013% 宏工科技 58.600 +7.540 +14.767% 精鍛科技 11.490 +1.290 +12.647% 台基股份 24.330 +2.380 +10.843% 隆盛科技 19.720 +1.890 +10.600% 德龍匯能 20.530 +1.870 +10.021% 萬向錢潮 12.090 +1.100 +10.009% 最後更新：2026/12/15 15:01",
       "provider": "",
       "category": "名稱",
       "price": 0.0,
